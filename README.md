@@ -7,6 +7,11 @@
 - 新增：**一键备份 / 一键还原**（系统运维 → 备份与恢复 → 一键备份）
 - 形态：Linux aarch64 **单文件可执行**，自带 Python 与 PyQt5，不依赖系统 Python 版本，目标机无需装任何依赖
 
+> **主程序下载**：61 MB 二进制放在 Release 附件里（超过 API 单次提交上限，不入库）——
+> [Releases → v2.5-arm64 → `kylinops-aarch64`](https://github.com/HHD8311/KylinOps-ARM/releases/download/v2.5-arm64/kylinops-aarch64)
+> 下载后改名为 `麒麟运管-aarch64` 放到本目录，与 `启动麒麟运管.sh` 同级即可。
+
+
 ## 一、直接用
 
 ```bash
@@ -26,7 +31,7 @@ bash 安装到系统.sh --remove          # 卸载
 
 | 文件 | 说明 |
 | --- | --- |
-| `麒麟运管-aarch64` | 主程序，AArch64 ELF 单文件（61,068,312 字节 ≈ 58 MB） |
+| `麒麟运管-aarch64` | 主程序，AArch64 ELF 单文件（61,068,312 字节 ≈ 58 MB）；**仓库内不放二进制，请从 Release 附件 `kylinops-aarch64` 下载后改回此名** |
 | `启动麒麟运管.sh` | 启动器：按 `uname -m` 自动挑程序，默认以最高权限启动 |
 | `安装到系统.sh` | 安装到 `/opt/kylinops`，生成菜单图标与 `kylinops` 命令（可卸载） |
 | `使用说明.md` | 完整使用文档：19 个功能模块 / 5 个工具逐页说明（§5.19 为一键备份与还原） |
